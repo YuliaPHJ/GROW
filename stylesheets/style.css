@@ -1,0 +1,118 @@
+@font-face {
+  font-family: "Arial Project";
+  src: url("../fonts/ARIALBD.TTF") format("truetype");
+  font-weight: 700 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --pink: #ff1685;
+  --green: #b7ff00;
+  --black: #000;
+  --white: #fff;
+}
+
+body {
+  font-family: "Arial Project", Arial, sans-serif;
+  color: var(--black);
+}
+
+/* SHOPPING */
+
+.title-track {
+  color: var(--pink);
+  font-family: "Arial Project", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 7.5cqw;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.carts-track img,
+.plastic-bag,
+.pink-bag-shape,
+.falling-item,
+.falling-label,
+.arrows-track img,
+.checkout-basket,
+.payment-card img,
+.terminal-image,
+.printer-image {
+  object-fit: contain;
+}
+
+/* BAGS */
+
+.bag-text {
+  color: var(--black);
+  font-family: "Arial Project", Arial, sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  -webkit-text-stroke: 0.35px currentColor;
+}
+
+.text-line {
+  color: var(--black);
+  font-family: "Arial Project", Arial, sans-serif;
+  font-weight: 900;
+  -webkit-text-stroke: 0.35px currentColor;
+}
+
+.plastic-bag,
+.pink-bag-shape,
+.falling-item,
+.falling-label {
+  pointer-events: none;
+}
+
+/* WELCOME */
+
+.typing-text {
+  color: var(--pink);
+  font-family: "Arial Project", Arial, sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* FURNITURE */
+
+.furniture-item {
+  cursor: pointer;
+}
+
+.furniture-item .item-image {
+  display: none;
+}
+
+.furniture-item .item-color {
+  display: block;
+}
+
+.furniture-item .item-bw,
+.furniture-item .item-yellow {
+  display: none;
+}
+
+.furniture-item:hover .item-color {
+  display: none;
+}
+
+.furniture-item:hover .item-yellow {
+  display: block;
+}
+
+.add-to-cart {
+  display: none;
+  font-family: "Arial Project", Arial, sans-serif;
+  font-weight: 900;
+  -webkit-text-stroke: 0.35px currentColor;
+}
+
+/* CHECKOUT */
+
+.come-text span {
+  font-family: "Arial Project", Arial, sans-serif;
+  font-weight: 900;
+  -webkit-text-stroke: 0.35px currentColor;
+}

@@ -1,0 +1,575 @@
+/* ПЛАНШЕТЫ */
+
+@media screen and (min-width: 601px) and (max-width: 1200px) {
+  .text-line {
+    font-size: 4.2cqw;
+    font-weight: 900;
+  }
+
+  .plastic-bag {
+    width: 60%;
+    height: 68%;
+  }
+
+  .pink-bag-shape {
+    width: 100%;
+    height: 85%;
+  }
+
+  .typing-text {
+    width: 84%;
+    font-size: 4cqw;
+    font-weight: 700;
+  }
+
+  .welcome-cart {
+    width: 12%;
+    height: 20%;
+  }
+
+  .item-image {
+    width: 72%;
+    height: 72%;
+  }
+
+  .checkout-basket {
+    width: 32%;
+    height: 40%;
+    left: 50%;
+  }
+
+  .come-text span {
+    font-size: 4cqw;
+    font-weight: 900;
+  }
+
+  .payment-card {
+    width: 42%;
+    height: 32%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .terminal-image {
+    width: 58%;
+    height: 58%;
+    left: 21%;
+    bottom: -3%;
+  }
+
+  .checkout-left .falling-item {
+    width: 60%;
+    height: auto;
+    max-width: none;
+  }
+}
+
+/* ТЕЛЕФОНЫ */
+
+@media screen and (max-width: 600px) {
+  .poster {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  /* SHOPPING */
+
+  .shopping-block {
+    height: 58cqw;
+  }
+
+  .shopping-title {
+    height: 17cqw;
+  }
+
+  .title-track {
+    font-size: 15cqw;
+    font-weight: 700;
+  }
+
+  .carts-line {
+    top: 17cqw;
+    height: 41cqw;
+  }
+
+  .carts-track {
+    display: flex;
+    width: max-content;
+    height: 100%;
+  }
+
+  .carts-group {
+    box-sizing: border-box;
+    width: 220cqw;
+    flex: 0 0 220cqw;
+    gap: 5cqw;
+    padding: 0 4cqw;
+  }
+
+  .carts-group img {
+    box-sizing: border-box;
+    width: 49cqw;
+    height: 90%;
+    max-width: none;
+    flex: 0 0 49cqw;
+    object-fit: contain;
+  }
+
+  /* ПАКЕТЫ */
+
+  .poster .bag-block {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    margin-bottom: 5cqw;
+    overflow: visible;
+  }
+
+  .poster .bag-left,
+  .poster .bag-right {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    flex: none;
+    overflow: hidden;
+  }
+
+  .poster .bag-left {
+    height: 125cqw;
+    min-height: 125cqw;
+    padding: 0;
+  }
+
+  .bag-text {
+    position: absolute;
+    top: 3%;
+    left: 0;
+    width: 100%;
+    height: 94%;
+    padding: 0 2cqw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 0;
+    z-index: 1;
+    font-weight: 900;
+  }
+
+  .bag-text .text-line {
+    display: block;
+    width: 100%;
+    flex: 0 0 auto;
+    font-size: 9cqw;
+    font-weight: 900;
+    line-height: 1.05;
+    text-align: center;
+    white-space: nowrap;
+    animation: textContrast 1.4s steps(1, end) infinite;
+  }
+
+  .plastic-bag {
+    position: absolute;
+    width: 72%;
+    height: 72%;
+    left: 50%;
+    top: 50%;
+    bottom: auto;
+    object-fit: contain;
+    object-position: center;
+    transform: translate(-50%, -50%);
+    transform-origin: center;
+    animation: mobileBagSway 2.5s ease-in-out infinite;
+    z-index: 2;
+  }
+
+  @keyframes mobileBagSway {
+    0%,
+    100% {
+      transform: translate(-50%, -50%) rotate(-2deg);
+    }
+
+    50% {
+      transform: translate(-50%, -50%) rotate(2deg);
+    }
+  }
+
+  .poster .bag-right {
+    height: 100cqw;
+    min-height: 100cqw;
+    padding: 0;
+  }
+
+  .pink-bag-shape {
+    width: 110%;
+    height: 95%;
+  }
+
+  .bag-right .falling-item {
+    width: 16%;
+    height: 20%;
+  }
+
+  /* ПЛАШКИ */
+
+  .bag-right .falling-label {
+    height: auto;
+    max-width: none;
+    object-fit: contain;
+    opacity: 1;
+    animation-name: mobileFallingLabels;
+    animation-duration: 3.8s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    will-change: transform;
+  }
+
+  .bag-right .label-one {
+    width: 39%;
+    top: 2%;
+    left: 2%;
+  }
+
+  .bag-right .label-two {
+    width: 32%;
+    top: 20%;
+    left: 32%;
+  }
+
+  .bag-right .label-three {
+    width: 37%;
+    top: 38%;
+    left: 58%;
+  }
+
+  .bag-right .label-four {
+    width: 37%;
+    top: 57%;
+    left: 5%;
+  }
+
+  .bag-right .label-five {
+    width: 39%;
+    top: 75%;
+    left: 58%;
+  }
+
+  @keyframes mobileFallingLabels {
+    from {
+      transform: translateY(-30cqw);
+    }
+
+    to {
+      transform: translateY(110cqw);
+    }
+  }
+
+  /* ПРИВЕТСТВИЕ */
+
+  .welcome-block {
+    height: auto;
+    min-height: 110cqw;
+    padding: 18cqw 5cqw;
+  }
+
+  .typing-text {
+    width: 96%;
+    font-size: 8.6cqw;
+    line-height: 1.2;
+    font-weight: 700;
+  }
+
+  .welcome-cart {
+    width: 23%;
+    height: 24%;
+  }
+
+  /* СТРЕЛКИ */
+
+  .arrows-window,
+  .arrows-between {
+    height: 15cqw;
+    min-height: 32px;
+  }
+
+  .arrows-group,
+  .arrows-color {
+    height: 100%;
+  }
+
+  .arrows-color img {
+    height: 100%;
+    width: auto;
+  }
+
+  /* МЕБЕЛЬ */
+
+  .furniture-window {
+    width: 100%;
+    height: 75cqw;
+    overflow: hidden;
+  }
+
+  .furniture-track {
+    display: flex;
+    width: 400%;
+    height: 100%;
+    animation: furnitureMove 8s linear infinite;
+    animation-play-state: running !important;
+  }
+
+  .furniture-group {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: 50%;
+    flex: 0 0 50%;
+    height: 100%;
+    align-items: center;
+  }
+
+  .furniture-item {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .furniture-item .item-image {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 80%;
+    height: 80%;
+    max-width: none;
+    object-fit: contain;
+    object-position: center;
+    transform: translate(-50%, -50%);
+    transform-origin: center;
+    pointer-events: none;
+  }
+
+  .furniture-item:hover .item-color,
+  .furniture-item:active .item-color {
+    display: block;
+  }
+
+  .furniture-item:hover .item-yellow,
+  .furniture-item:active .item-yellow {
+    display: none;
+  }
+
+  .furniture-window:hover .furniture-track {
+    animation-play-state: running !important;
+  }
+
+  /* ОПЛАТА */
+
+  .poster .checkout-block {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+  }
+
+  .poster .checkout-left,
+  .poster .checkout-right {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    flex: none;
+    overflow: hidden;
+  }
+
+  .poster .checkout-left {
+    height: 100cqw;
+    min-height: 100cqw;
+    padding: 0;
+  }
+
+  .checkout-left .falling-item {
+    width: 28%;
+    height: auto;
+    max-width: none;
+  }
+
+  .checkout-basket {
+    width: 52%;
+    height: 52%;
+    left: 50%;
+    bottom: 2%;
+  }
+
+  .poster .checkout-right {
+    height: 125cqw;
+    min-height: 125cqw;
+    padding: 0;
+  }
+
+  .come-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 4cqw 3cqw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0;
+    overflow: hidden;
+    transform: none;
+    z-index: 1;
+  }
+
+  .come-text::before,
+  .come-text::after {
+    content: none !important;
+  }
+
+  .come-text span {
+    display: block;
+    width: 100%;
+    height: auto;
+    flex: 0 0 auto;
+    color: #ff1685;
+    font-family: "Arial Project", Arial, sans-serif;
+    font-size: 7.2cqw;
+    line-height: 1.1;
+    font-weight: 900;
+    text-align: center;
+    white-space: nowrap;
+    -webkit-text-stroke: 0.35px currentColor;
+  }
+
+  /* ТЕРМИНАЛ */
+
+  .terminal-image {
+    position: absolute;
+    width: 88%;
+    height: 85%;
+    left: 6%;
+    top: auto;
+    bottom: 0;
+    object-fit: contain;
+    z-index: 2;
+  }
+
+  /* КАРТА */
+
+  .payment-card {
+    position: absolute;
+    width: 78%;
+    height: 55cqw;
+    left: 50%;
+    top: 50%;
+    bottom: auto;
+    transform: translate(-50%, -50%);
+    animation: mobileCardTap 1.5s ease-in-out infinite;
+    z-index: 5;
+    will-change: transform;
+  }
+
+  .payment-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  @keyframes mobileCardTap {
+    0%,
+    100% {
+      transform: translate(-50%, -50%);
+    }
+
+    50% {
+      transform: translate(-50%, calc(-50% + 10cqw));
+    }
+  }
+
+  /* ПРИНТЕР */
+
+  .printer-scene {
+    transform: translateY(-8cqw);
+  }
+
+  .receipt-front {
+    top: 27cqw;
+  }
+}
+
+/* УЗКИЕ ТЕЛЕФОНЫ */
+
+@media screen and (max-width: 380px) {
+  .title-track {
+    font-size: 14cqw;
+    font-weight: 700;
+  }
+
+  .bag-text .text-line {
+    font-size: 8cqw;
+    font-weight: 900;
+  }
+
+  .typing-text {
+    font-size: 7.8cqw;
+    font-weight: 700;
+  }
+
+  .furniture-window {
+    height: 75cqw;
+  }
+
+  .come-text span {
+    font-size: 6.6cqw;
+    font-weight: 900;
+  }
+
+  .checkout-basket {
+    width: 48%;
+  }
+
+  .checkout-left .falling-item {
+    width: 28%;
+    height: auto;
+  }
+
+  .terminal-image {
+    width: 88%;
+    left: 6%;
+  }
+
+  .payment-card {
+    width: 78%;
+    left: 50%;
+  }
+}
+
+/* ШИРОКИЕ ТЕЛЕФОНЫ */
+
+@media screen and (min-width: 430px) and (max-width: 600px) {
+  .bag-text .text-line {
+    font-size: 9cqw;
+  }
+
+  .come-text span {
+    font-size: 7.2cqw;
+  }
+}
+
+/* УВЕЛИЧЕНИЕ ЧЕКОВ */
+
+.checkout-left img.falling-item {
+  width: 38% !important;
+  height: auto !important;
+  max-width: none !important;
+}

@@ -1,0 +1,615 @@
+/* БЛОК 1 — ЗАГОЛОВОК */
+
+.title-track {
+  animation: titleMove 8s linear infinite;
+  will-change: transform;
+}
+
+@keyframes titleMove {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* ТЕЛЕЖКИ */
+
+.cart-single {
+  animation: none !important;
+}
+
+.carts-track {
+  display: flex;
+  animation: cartsMove 3s linear infinite;
+  will-change: transform;
+}
+
+@keyframes cartsMove {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+/* ПАКЕТ */
+
+.plastic-bag {
+  animation: bagSway 2.5s ease-in-out infinite;
+}
+
+@keyframes bagSway {
+  0%,
+  100% {
+    transform: translateX(-50%) rotate(-2deg);
+  }
+
+  50% {
+    transform: translateX(-50%) rotate(2deg);
+  }
+}
+
+/* МЕРЦАНИЕ ТЕКСТА */
+
+.text-line {
+  color: #000;
+  animation: textContrast 1.4s steps(1, end) infinite;
+}
+
+.line-1 {
+  animation-delay: 0s;
+}
+.line-2 {
+  animation-delay: 0.2s;
+}
+.line-3 {
+  animation-delay: 0.4s;
+}
+.line-4 {
+  animation-delay: 0.6s;
+}
+.line-5 {
+  animation-delay: 0.8s;
+}
+.line-6 {
+  animation-delay: 1s;
+}
+.line-7 {
+  animation-delay: 1.2s;
+}
+
+@keyframes textContrast {
+  0%,
+  49% {
+    color: #000;
+  }
+  50%,
+  100% {
+    color: #fff;
+  }
+}
+
+/* ПАДАЮЩИЕ ПРЕДМЕТЫ */
+
+.falling-item {
+  animation: fallingObjects 4.5s linear infinite;
+}
+
+.item-one {
+  animation-delay: 0s;
+}
+.item-two {
+  animation-delay: -1.1s;
+}
+.item-three {
+  animation-delay: -2.2s;
+}
+.item-four {
+  animation-delay: -3.3s;
+}
+
+@keyframes fallingObjects {
+  from {
+    transform: translateY(-35cqw);
+  }
+  to {
+    transform: translateY(55cqw);
+  }
+}
+
+/* ПАДАЮЩИЕ ПЛАШКИ */
+
+.falling-label {
+  animation: fallingLabels 4.5s linear infinite;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.label-one {
+  animation-delay: 0s;
+}
+.label-two {
+  animation-delay: -0.9s;
+}
+.label-three {
+  animation-delay: -1.8s;
+}
+.label-four {
+  animation-delay: -2.7s;
+}
+.label-five {
+  animation-delay: -3.6s;
+}
+
+@keyframes fallingLabels {
+  0% {
+    transform: translateY(-35cqw);
+    opacity: 0;
+  }
+
+  8%,
+  85% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(55cqw);
+    opacity: 0;
+  }
+}
+
+/* БЛОК 3 — ПРИВЕТСТВИЕ */
+
+.welcome-block {
+  animation: welcomeColors 2s steps(1, end) infinite;
+}
+
+@keyframes welcomeColors {
+  0%,
+  49% {
+    background-color: #000;
+  }
+
+  50%,
+  100% {
+    background-color: #ff1685;
+  }
+}
+
+.typing-text {
+  animation: welcomeTextColors 2s steps(1, end) infinite;
+}
+
+@keyframes welcomeTextColors {
+  0%,
+  49% {
+    color: #fff;
+  }
+  50%,
+  100% {
+    color: #000;
+  }
+}
+
+/* КОРЗИНЫ В БЛОКЕ ПРИВЕТСТВИЯ */
+
+.welcome-cart-left,
+.welcome-cart-right {
+  animation: basketRoute 12s linear infinite;
+  will-change: left, top;
+}
+
+.welcome-cart-right {
+  animation-delay: -6s;
+}
+
+@keyframes basketRoute {
+  0% {
+    left: 1%;
+    top: 75%;
+  }
+
+  25% {
+    left: 1%;
+    top: 1%;
+  }
+
+  50% {
+    left: 83%;
+    top: 1%;
+  }
+
+  75% {
+    left: 83%;
+    top: 75%;
+  }
+
+  100% {
+    left: 1%;
+    top: 75%;
+  }
+}
+
+/* СТРЕЛКИ */
+
+.arrows-track {
+  animation: arrowsMove 8s linear infinite;
+  will-change: transform;
+}
+
+@keyframes arrowsMove {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* СМЕНА ЦВЕТА СТРЕЛОК */
+
+.arrows-color img:first-child {
+  animation: arrowsColorOne 1s steps(1, end) infinite;
+}
+
+.arrows-color img:nth-child(2) {
+  animation: arrowsColorTwo 1s steps(1, end) infinite;
+}
+
+@keyframes arrowsColorOne {
+  0%,
+  49.9% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes arrowsColorTwo {
+  0%,
+  49.9% {
+    opacity: 0;
+  }
+  50%,
+  100% {
+    opacity: 1;
+  }
+}
+
+/* МЕБЕЛЬ */
+
+.furniture-track {
+  animation: furnitureMove 4s linear infinite;
+  will-change: transform;
+}
+
+@keyframes furnitureMove {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.furniture-window:hover .furniture-track {
+  animation-play-state: paused;
+}
+
+/* ПАДАЮЩИЕ БИЛЕТЫ */
+
+.checkout-left {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.checkout-left .falling-item {
+  position: absolute;
+  width: 28%;
+  height: auto;
+  max-width: none;
+  object-fit: contain;
+  opacity: 0;
+  z-index: 3;
+  will-change: transform, opacity;
+  animation: ticketFall 4.5s linear infinite;
+}
+
+.checkout-left .ticket-one {
+  top: 2%;
+  left: 0%;
+  --ticket-angle: -13deg;
+  animation-delay: 0s;
+}
+
+.checkout-left .ticket-two {
+  top: 2%;
+  left: 14%;
+  --ticket-angle: 13deg;
+  animation-delay: -0.65s;
+}
+
+.checkout-left .ticket-three {
+  top: 2%;
+  left: 30%;
+  --ticket-angle: -9deg;
+  animation-delay: -1.3s;
+}
+
+.checkout-left .ticket-four {
+  top: 2%;
+  left: 59%;
+  --ticket-angle: 21deg;
+  animation-delay: -1.95s;
+}
+
+.checkout-left .ticket-five {
+  top: 2%;
+  left: 12%;
+  --ticket-angle: 8deg;
+  animation-delay: -2.6s;
+}
+
+.checkout-left .ticket-six {
+  top: 2%;
+  left: 50%;
+  --ticket-angle: -23deg;
+  animation-delay: -3.25s;
+}
+
+.checkout-left .ticket-seven {
+  top: 2%;
+  left: 68%;
+  --ticket-angle: 15deg;
+  animation-delay: -3.9s;
+}
+
+@keyframes ticketFall {
+  0% {
+    transform: translateY(-35cqw) rotate(var(--ticket-angle));
+    opacity: 0;
+  }
+
+  8%,
+  85% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(55cqw) rotate(var(--ticket-angle));
+    opacity: 0;
+  }
+}
+
+/* ПОКАЧИВАНИЕ КОРЗИНЫ */
+
+.checkout-basket {
+  position: absolute;
+  z-index: 2;
+  transform-origin: 50% 20%;
+  animation: basketSway 1.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes basketSway {
+  0%,
+  100% {
+    transform: translateX(-50%) rotate(-5deg);
+  }
+
+  50% {
+    transform: translateX(-50%) rotate(5deg);
+  }
+}
+
+/* ПРОЯВЛЕНИЕ ТЕКСТА */
+
+.come-text {
+  overflow: hidden;
+}
+
+.come-text::before,
+.come-text::after {
+  content: none !important;
+}
+
+.come-text span {
+  display: block;
+  opacity: 0;
+  animation: comeReveal 2s steps(1, end) infinite;
+}
+
+.come-text span:nth-child(5) {
+  animation-delay: 0s;
+}
+
+.come-text span:nth-child(4),
+.come-text span:nth-child(6) {
+  animation-delay: 0.12s;
+}
+
+.come-text span:nth-child(3),
+.come-text span:nth-child(7) {
+  animation-delay: 0.24s;
+}
+
+.come-text span:nth-child(2),
+.come-text span:nth-child(8) {
+  animation-delay: 0.36s;
+}
+
+.come-text span:nth-child(1),
+.come-text span:nth-child(9) {
+  animation-delay: 0.48s;
+}
+
+@keyframes comeReveal {
+  0%,
+  15% {
+    opacity: 0;
+  }
+  16%,
+  65% {
+    opacity: 1;
+  }
+  66%,
+  100% {
+    opacity: 0;
+  }
+}
+
+/* ДВИЖЕНИЕ КАРТЫ */
+
+.payment-card {
+  animation: cardTap 1.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes cardTap {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(35%, 35%);
+  }
+}
+
+/* ПРИНТЕР */
+
+.receipt-back {
+  display: none;
+}
+
+.receipt-front {
+  animation: receiptReveal 5s ease-in-out infinite;
+  will-change: clip-path;
+}
+
+@keyframes receiptReveal {
+  0%,
+  10% {
+    clip-path: inset(0 0 100% 0);
+  }
+
+  55%,
+  75% {
+    clip-path: inset(0 0 0 0);
+  }
+
+  100% {
+    clip-path: inset(0 0 100% 0);
+  }
+}
+
+/* МОБИЛЬНЫЕ АНИМАЦИИ */
+
+@media screen and (max-width: 600px) {
+  .cart-single {
+    animation: none !important;
+  }
+
+  .carts-track {
+    animation: cartsMove 3s linear infinite !important;
+  }
+
+  .furniture-track,
+  .furniture-window:hover .furniture-track {
+    animation: furnitureMove 8s linear infinite !important;
+    animation-play-state: running !important;
+  }
+
+  .bag-text .text-line {
+    animation-name: textContrast !important;
+    animation-duration: 1.4s !important;
+    animation-timing-function: steps(1, end) !important;
+    animation-iteration-count: infinite !important;
+  }
+
+  .bag-text .line-1 {
+    animation-delay: 0s !important;
+  }
+  .bag-text .line-2 {
+    animation-delay: 0.2s !important;
+  }
+  .bag-text .line-3 {
+    animation-delay: 0.4s !important;
+  }
+  .bag-text .line-4 {
+    animation-delay: 0.6s !important;
+  }
+  .bag-text .line-5 {
+    animation-delay: 0.8s !important;
+  }
+  .bag-text .line-6 {
+    animation-delay: 1s !important;
+  }
+  .bag-text .line-7 {
+    animation-delay: 1.2s !important;
+  }
+
+  .welcome-cart-left,
+  .welcome-cart-right {
+    width: 23%;
+    height: 24%;
+    animation-name: mobileBasketRoute !important;
+    animation-duration: 12s !important;
+    animation-timing-function: linear !important;
+    animation-iteration-count: infinite !important;
+  }
+
+  .welcome-cart-left {
+    animation-delay: 0s !important;
+  }
+
+  .welcome-cart-right {
+    animation-delay: -6s !important;
+  }
+
+  @keyframes mobileBasketRoute {
+    0% {
+      left: 0%;
+      top: 76%;
+    }
+    25% {
+      left: 0%;
+      top: 0%;
+    }
+    50% {
+      left: 77%;
+      top: 0%;
+    }
+    75% {
+      left: 77%;
+      top: 76%;
+    }
+    100% {
+      left: 0%;
+      top: 76%;
+    }
+  }
+
+  .checkout-left .falling-item {
+    width: 60%;
+    height: auto;
+  }
+}
+
+/* УМЕНЬШЕНИЕ АНИМАЦИИ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}

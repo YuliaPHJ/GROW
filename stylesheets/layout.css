@@ -1,0 +1,560 @@
+/* ОСНОВА */
+
+.poster {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  overflow: hidden;
+  container-type: inline-size;
+}
+
+/* БЛОК 1 — SHOPPING */
+
+.shopping-block {
+  position: relative;
+  width: 100%;
+  height: 29cqw;
+  background: #000;
+  overflow: hidden;
+}
+
+.shopping-title {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 8.7cqw;
+  background: #b7ff00;
+  overflow: hidden;
+  z-index: 3;
+}
+
+.title-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  height: 100%;
+}
+
+.title-track span {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.carts-line {
+  position: absolute;
+  top: 8.7cqw;
+  left: 0;
+  width: 100%;
+  height: 20.3cqw;
+  overflow: hidden;
+  background: #000;
+}
+
+.carts-track {
+  display: flex;
+  width: max-content;
+  height: 100%;
+  gap: 0;
+}
+
+.carts-group {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 140cqw;
+  height: 100%;
+  flex: 0 0 140cqw;
+  gap: 5cqw;
+  padding: 0 2.5cqw;
+}
+
+.carts-group img {
+  width: 30cqw;
+  height: 90%;
+  max-width: none;
+  object-fit: contain;
+  flex: 0 0 30cqw;
+}
+
+/* БЛОК 2 — ПАКЕТЫ */
+
+.bag-block {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  height: 46.13cqw;
+  overflow: hidden;
+}
+
+.bag-left,
+.bag-right {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.bag-left {
+  background: #ff1685;
+}
+
+.bag-right {
+  background: #b7ff00;
+}
+
+.bag-text {
+  position: absolute;
+  top: 3%;
+  left: 0;
+  width: 100%;
+  height: 94%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 0;
+  z-index: 1;
+}
+
+.text-line {
+  display: block;
+  flex: 0 0 auto;
+  width: 100%;
+  text-align: center;
+  font-size: 4.5cqw;
+  line-height: 1.2;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.plastic-bag {
+  position: absolute;
+  width: 65%;
+  height: 72%;
+  left: 50%;
+  bottom: 4%;
+  object-fit: contain;
+  object-position: center bottom;
+  transform: translateX(-50%);
+  transform-origin: center bottom;
+  z-index: 2;
+}
+
+.falling-item {
+  position: absolute;
+  width: 13%;
+  height: 17%;
+  object-fit: contain;
+  z-index: 1;
+}
+
+.item-one {
+  top: 2%;
+  left: 8%;
+}
+
+.item-two {
+  top: 24%;
+  left: 32%;
+}
+
+.item-three {
+  top: 7%;
+  left: 57%;
+}
+
+.item-four {
+  top: 30%;
+  right: 7%;
+}
+
+/* ПЛАШКИ */
+
+.falling-label {
+  position: absolute;
+  display: block;
+  width: auto;
+  height: 6cqw;
+  max-width: 30cqw;
+  object-fit: contain;
+  z-index: 3;
+  pointer-events: none;
+  transform-origin: center;
+}
+
+.label-one {
+  width: 29cqw;
+  top: 5%;
+  left: 2%;
+  rotate: -12deg;
+}
+
+.label-two {
+  width: 17cqw;
+  top: 5%;
+  left: 22%;
+  rotate: 9deg;
+}
+
+.label-three {
+  width: 21.5cqw;
+  top: 5%;
+  left: 42%;
+  rotate: -8deg;
+}
+
+.label-four {
+  width: 21.5cqw;
+  top: 5%;
+  left: 62%;
+  rotate: 12deg;
+}
+
+.label-five {
+  width: 24cqw;
+  top: 5%;
+  left: 82%;
+  rotate: -7deg;
+}
+
+.pink-bag-shape {
+  position: absolute;
+  width: 115%;
+  height: 95%;
+  left: 50%;
+  bottom: -3%;
+  transform: translateX(-50%);
+  object-fit: contain;
+  object-position: center bottom;
+  z-index: 2;
+}
+
+/* БЛОК 3 — ПРИВЕТСТВИЕ */
+
+.welcome-block {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 46cqw;
+  padding: 7cqw 12cqw;
+  background: #000;
+  overflow: hidden;
+}
+
+.typing-text {
+  position: relative;
+  width: 80%;
+  color: #ff1685;
+  font-size: 4.3cqw;
+  line-height: 1.3;
+  font-weight: 900;
+  text-align: center;
+  z-index: 2;
+}
+
+.welcome-cart {
+  position: absolute;
+  width: 16%;
+  height: 24%;
+  object-fit: contain;
+}
+
+.welcome-cart-left {
+  left: 1%;
+  top: 75%;
+}
+
+.welcome-cart-right {
+  left: 83%;
+  top: 1%;
+}
+
+/* БЛОК 4 — СТРЕЛКИ */
+
+.furniture-block {
+  width: 100%;
+  background: #000;
+  overflow: hidden;
+}
+
+.arrows-window {
+  position: relative;
+  width: 100%;
+  height: 7cqw;
+  overflow: hidden;
+  background: #b7ff00;
+}
+
+.arrows-between {
+  width: 100%;
+  height: 7cqw;
+  overflow: hidden;
+  background: #b7ff00;
+}
+
+.arrows-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  height: 100%;
+}
+
+.arrows-group {
+  display: block;
+  flex: 0 0 auto;
+  height: 100%;
+  width: max-content;
+}
+
+.arrows-color {
+  position: relative;
+  height: 100%;
+  width: max-content;
+}
+
+.arrows-color img {
+  display: block;
+  height: 100%;
+  width: auto;
+  max-width: none;
+  object-fit: contain;
+}
+
+.arrows-color img:nth-child(2) {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+/* МЕБЕЛЬ */
+
+.furniture-window {
+  width: 100%;
+  height: 35cqw;
+  overflow: hidden;
+  background: #000;
+}
+
+.furniture-track {
+  display: flex;
+  width: 200%;
+  height: 100%;
+}
+
+.furniture-group {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  flex: 0 0 50%;
+  width: 50%;
+  height: 100%;
+  align-items: center;
+}
+
+.furniture-item {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+.item-image {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: block;
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+  object-position: center;
+  transform: translate(-50%, -50%);
+  transform-origin: center;
+}
+
+.item-color {
+  z-index: 1;
+}
+
+.item-bw {
+  z-index: 2;
+}
+
+.item-yellow {
+  z-index: 3;
+}
+
+.add-to-cart {
+  position: absolute;
+  left: 50%;
+  bottom: 8%;
+  transform: translateX(-50%);
+  color: #b7ff00;
+  font-size: 2cqw;
+  font-weight: 900;
+  white-space: nowrap;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 4;
+}
+
+/* БЛОК 5 — ОПЛАТА */
+
+.checkout-block {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  min-height: 46cqw;
+  overflow: hidden;
+}
+
+.checkout-left,
+.checkout-right {
+  position: relative;
+  min-width: 0;
+  height: 46cqw;
+  overflow: hidden;
+}
+
+.checkout-left {
+  background: #ff1685;
+}
+
+.checkout-right {
+  background: #b7ff00;
+}
+
+.checkout-left .falling-item {
+  position: absolute;
+  width: 20%;
+  height: 40%;
+  object-fit: contain;
+  z-index: 1;
+}
+
+.checkout-basket {
+  position: absolute;
+  width: 50%;
+  height: 45%;
+  left: 50%;
+  bottom: 2%;
+  transform: translateX(-50%);
+  object-fit: contain;
+  z-index: 3;
+}
+
+.come-text {
+  position: absolute;
+  top: 3%;
+  left: 0;
+  width: 100%;
+  height: 94%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.come-text span {
+  display: block;
+  flex: 0 0 auto;
+  width: 100%;
+  color: #ff1685;
+  font-size: 3.9cqw;
+  line-height: 1;
+  font-weight: 900;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* КАРТА И ТЕРМИНАЛ */
+
+.payment-card {
+  position: absolute;
+  width: 45%;
+  height: 35%;
+  left: 28%;
+  top: 35%;
+  z-index: 4;
+}
+
+.payment-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.terminal-image {
+  position: absolute;
+  width: 75%;
+  height: 75%;
+  left: 12%;
+  bottom: -5%;
+  object-fit: contain;
+  z-index: 2;
+}
+
+/* БЛОК 6 — ПРИНТЕР */
+
+.printer-block {
+  position: relative;
+  width: 100%;
+  padding: 5cqw 0 15cqw;
+  background: #000;
+  overflow: visible;
+}
+
+.printer-scene {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1929 / 900;
+  overflow: visible;
+  transform: translateY(-160px);
+}
+
+.receipt-back {
+  display: none;
+}
+
+.printer-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.receipt-front {
+  position: absolute;
+  left: 5%;
+  top: 400px;
+  width: 90%;
+  height: auto;
+  overflow: visible;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.receipt-front img {
+  display: block;
+  width: 95%;
+  max-width: none;
+  height: auto;
+  margin-left: auto;
+  margin-right: auto;
+  object-fit: contain;
+}
+
+.receipt-mask {
+  display: none;
+}
